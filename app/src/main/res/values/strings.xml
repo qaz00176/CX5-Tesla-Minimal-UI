@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CX-5 Drive UI</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="gps_searching">GPS CONNECTING</string>
+    <string name="gps_locked">GPS ACTIVE</string>
+    <string name="gps_no_perm">GPS PERMISSION OFF</string>
+    <string name="nav_title">Navigation</string>
+    <string name="media_title">Media</string>
+    <string name="media_subtitle">Media controls</string>
+    <string name="shortcuts_title">Custom shortcuts</string>
+    <string name="apps_title">全部應用程式</string>
+</resources>
